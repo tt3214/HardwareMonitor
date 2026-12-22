@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hardware Monitor">
+  <rect width="256" height="256" rx="56" fill="#78350F"/>
+  <rect x="44" y="52" width="168" height="120" rx="14" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <path d="M68 128h30l16-34 24 52 16-30h34" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 208h48M128 172v36" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+</svg>

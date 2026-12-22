@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Dependency-free test runner for Hardware Monitor. Compiles Core and Sys directly (no UI).
+      Unit tests:   dotnet run -c Release
+      Live checks:  dotnet run -c Release, plus the live flag
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>HardwareMonitor.Tests</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\source\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+    <Compile Include="..\source\Sys\*.cs" Link="Sys\%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HardwareMonitor</AssemblyName>
+    <RootNamespace>HardwareMonitor</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Hardware Monitor</Product>
+    <Description>Live CPU, memory, disk, graphics, network and battery readings with small charts. Read-only, installs no driver.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
